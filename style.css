@@ -1917,3 +1917,125 @@ textarea {
     transform: translateY(-4px);
     box-shadow: 0 8px 20px rgba(99, 102, 241, 0.30);
 }
+/* Media Queries */
+@media (max-width: 992px) {
+    .container {
+        width: 92%;
+    }
+
+    .hero-container,
+    .about-container,
+    .contact-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .hero-content,
+    .about-content,
+    .contact-content {
+        text-align: center;
+    }
+
+    .hero-image,
+    .about-image {
+        max-width: 650px;
+        margin: auto;
+    }
+
+    .hero-buttons,
+    .hero-stats {
+        justify-content: center;
+    }
+
+    .services-grid,
+    .work-grid,
+    .solutions-grid,
+    .testimonials-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-main {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .trusted-container {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-menu {
+        display: none;
+    }
+
+    .hero-title {
+        font-size: 38px;
+    }
+
+    .section-title {
+        font-size: 32px;
+    }
+
+    .services-grid,
+    .work-grid,
+    .solutions-grid,
+    .testimonials-grid,
+    .footer-main {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .hero-buttons a {
+        width: 100%;
+        text-align: center;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .contact-form {
+        width: 100%;
+    }
+}
+
+@media (max-width: 576px) {
+    .container {
+        width: 90%;
+    }
+
+    .hero {
+        padding: 55px 0;
+    }
+
+    .hero-title {
+        font-size: 32px;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+
+    .hero-description,
+    .section-description {
+        font-size: 14px;
+    }
+
+    .services,
+    .solutions,
+    .work,
+    .about,
+    .testimonials,
+    .contact {
+        padding: 55px 0;
+    }
+
+    .contact-form {
+        padding: 22px 16px;
+    }
+}
